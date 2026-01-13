@@ -1,0 +1,92 @@
+# Python-generated files
+*.py[oc]
+wheels/
+*.egg-info
+
+# ===============================
+# Python
+# ===============================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# ===============================
+# Virtual environments
+# ===============================
+.env
+.venv
+venv/
+ENV/
+env/
+.conda/
+
+# ===============================
+# Packaging / build
+# ===============================
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ===============================
+# Test / coverage
+# ===============================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ===============================
+# Logs
+# ===============================
+*.log
+
+# ===============================
+# Jupyter
+# ===============================
+.ipynb_checkpoints/
+
+# ===============================
+# PyCharm / IntelliJ
+# ===============================
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ===============================
+# VS Code (caso use junto)
+# ===============================
+.vscode/
+
+# ===============================
+# OS files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# dotenv / secrets
+# ===============================
+.env.*
+!.env.example
+
+# ===============================
+# mypy / static analysis
+# ===============================
+.mypy_cache/
+.pyright/
+
+# ===============================
+# SQLite / local databases
+# ===============================
+*.sqlite3
+*.db
